@@ -18,7 +18,7 @@ api:
 
 ota:
   - platform: esphome
-    password: !secret plug8__ota_password
+    encryption:
 
 wifi:
   ssid: !secret niot_ssid

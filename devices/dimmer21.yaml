@@ -6,7 +6,7 @@ api:
     key: !secret dimmer21__encryption_key
 ota:
   platform: esphome
-  password: !secret dimmer21__ota_password
+  encryption:
 bk72xx:
   board: generic-bk7231n-qfn32-tuya
 wifi:
