@@ -6,7 +6,7 @@ api:
     key: !secret dimmer9__encryption_key
 ota:
   platform: esphome
-  password: !secret dimmer9__ota_password
+  encryption:
 esp8266:
   board: esp01_1m
 wifi:
