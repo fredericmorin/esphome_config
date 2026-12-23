@@ -30,6 +30,7 @@ tuya:
 light:
   - platform: tuya
     name: Dimmer
+    restore_mode: RESTORE_DEFAULT_OFF
     switch_datapoint: 1
     dimmer_datapoint: 2
     min_value: 10
