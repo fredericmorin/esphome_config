@@ -9,7 +9,7 @@ api:
     key: !secret aqi1__encryption_key
 ota:
   platform: esphome
-  password: !secret aqi1__ota_password
+  encryption:
 wifi:
   ssid: !secret niot_ssid
   password: !secret niot_password
