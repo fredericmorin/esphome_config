@@ -15,7 +15,6 @@ wifi:
   use_address: 10.32.5.99
 web_server:
 mdns:
-captive_portal:
 
 # Make sure logging is not using the serial port
 logger:
