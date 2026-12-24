@@ -6,6 +6,7 @@ api:
     key: !secret humi1__encryption_key
 ota:
   platform: esphome
+  encryption:
 esp8266:
   board: esp8285
 wifi:
@@ -14,7 +15,6 @@ wifi:
   use_address: 10.32.5.74
 web_server:
 mdns:
-captive_portal:
 logger:
 
 substitutions:
