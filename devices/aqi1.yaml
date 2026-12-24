@@ -4,6 +4,9 @@ esphome:
 esp8266:
   #pinout https://hobbycomponents.com/development-boards/864-wemos-d1-mini-pro-esp8266-development-board
   board: esp01_1m
+external_components:
+  - source: github://fredericmorin/esphome@senseair-drain-2026.12.2
+    components: [senseair]
 api:
   encryption:
     key: !secret aqi1__encryption_key
