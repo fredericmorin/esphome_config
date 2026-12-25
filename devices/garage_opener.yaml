@@ -1,6 +1,6 @@
 substitutions:
-  id_prefix: ratgdov25i
-  friendly_name: "ratgdov2.5i"
+  id_prefix: garage_opener
+  friendly_name: "Garage Opener"
   uart_tx_pin: D1
   uart_rx_pin: D2
   input_obst_pin: D7
@@ -38,7 +38,7 @@ uart:
 api:
   id: api_server
   encryption:
-    key: !secret ratgdov25i__encryption_key
+    key: !secret garage_opener__encryption_key
 ota:
   platform: esphome
   encryption:

@@ -17,7 +17,7 @@ checking.
 ## Device configs (`devices/`)
 
 One flat file per device, named after the device (`dimmer*`, `plug*`, `outplug*`, `led*`, `ir*`,
-`humi*`, `aqi*`, plus one-offs like `hvac1`, `emporiavue2`, `ratgdov25i`). The filename,
+`humi*`, `aqi*`, plus one-offs like `hvac1`, `emporiavue2`, `garage_opener`). The filename,
 `esphome.name`, and the HA entity prefix are all the same string — keep them in sync.
 
 Configs are standalone: no shared packages, no common substitution layer. A change that should
@@ -32,7 +32,7 @@ Three platform families are in use:
 - **bk72xx / rtl87xx** (LibreTiny) — the `dimmer2x`/`plug2x` generation of Tuya hardware.
 - **esp32** — `hvac1`, `emporiavue2`, and the `lolin_s2_mini` board.
 
-`emporiavue2` and `hvac1` pull `external_components:` from GitHub; `ratgdov25i` pulls a remote
+`emporiavue2` and `hvac1` pull `external_components:` from GitHub; `garage_opener` pulls a remote
 `packages:` base config. Those three are thin wrappers around upstream projects — check upstream
 before changing their structure.
 
